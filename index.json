@@ -1,33 +1,33 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T12:03:57.734Z",
+  "generated_at": "2026-12-11T13:32:05.737Z",
   "packages": {
     "codex-subscription": {
       "id": "codex-subscription",
       "name": "Codex Subscription",
       "kind": "provider",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/codex-subscription",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/codex-subscription",
       "summary": {
         "en": "ChatGPT Codex subscription provider with built-in OAuth login",
         "zh": "内置 OAuth 登录的 ChatGPT Codex 订阅中转站插件"
       },
       "files": [
         {
+          "path": "gale.json",
+          "dist_path": "files/codex-subscription/gale.json",
+          "sha256": "7386fa9015c2f44df99d1cd456954e0a29143c31af378a2c4127919ac4086777",
+          "sha512": "sha512-j7dsIT96grtiWEIIjItM16AIZWHrjFUMm0oETUW8n0U0jpL16je8nNlDoTd+SBQKemTZlH+To2ZEBMWqjC6Qvg==",
+          "bytes": 232
+        },
+        {
           "path": "index.mjs",
           "dist_path": "files/codex-subscription/index.mjs",
           "sha256": "fb370fb88d2369a30bcda50bc8786edac0825a5ffa049deb198c4ef1ee9b2719",
           "sha512": "sha512-vG1JGqwJcNOaxovC17xxddKqi3zl30CkPGYZDodbuqp4kCQWJs+JNqnLa7SihgXG4r0X5+6038bY8+U6Y4czhw==",
           "bytes": 442
-        },
-        {
-          "path": "literouter.json",
-          "dist_path": "files/codex-subscription/literouter.json",
-          "sha256": "7386fa9015c2f44df99d1cd456954e0a29143c31af378a2c4127919ac4086777",
-          "sha512": "sha512-j7dsIT96grtiWEIIjItM16AIZWHrjFUMm0oETUW8n0U0jpL16je8nNlDoTd+SBQKemTZlH+To2ZEBMWqjC6Qvg==",
-          "bytes": 232
         }
       ]
     },
@@ -36,27 +36,27 @@
       "name": "Context Compactor",
       "kind": "middleware",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/context-compactor",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/context-compactor",
       "summary": {
         "en": "Compacts long conversation histories before sending upstream",
         "zh": "在请求发往上游前自动压缩过长的对话历史"
       },
       "files": [
         {
+          "path": "gale.json",
+          "dist_path": "files/context-compactor/gale.json",
+          "sha256": "8a327f9adabd7c09108c8339537e329bbab6a8d79fbda81e9ee102a8a67232ec",
+          "sha512": "sha512-sgWv+nNMalrW3RWRUyAAxj3q7/TjuNQBGEd5Lc1GvDv9oZDdq61BW+10kqgJCZ0uEg36xlNqs8kS58MWkUvKfw==",
+          "bytes": 835
+        },
+        {
           "path": "index.mjs",
           "dist_path": "files/context-compactor/index.mjs",
           "sha256": "f0b09bfd38d796bd8fc5bd15ff69ac381db58c7b4de2cd6f901a2ed295d4c94f",
           "sha512": "sha512-Dvx5JTUYO1nILdr/+jWnE7Sv5jFDdmfKSg4qT7rryCjlZuQTJwwbegpMQ3N1xJh07tMe2BQalxVz5SpzOF3sXQ==",
           "bytes": 7680
-        },
-        {
-          "path": "literouter.json",
-          "dist_path": "files/context-compactor/literouter.json",
-          "sha256": "8a327f9adabd7c09108c8339537e329bbab6a8d79fbda81e9ee102a8a67232ec",
-          "sha512": "sha512-sgWv+nNMalrW3RWRUyAAxj3q7/TjuNQBGEd5Lc1GvDv9oZDdq61BW+10kqgJCZ0uEg36xlNqs8kS58MWkUvKfw==",
-          "bytes": 835
         }
       ]
     },
@@ -65,27 +65,27 @@
       "name": "Example Provider",
       "kind": "provider",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/example-provider",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/example-provider",
       "summary": {
         "en": "Reference JS provider plugin template",
         "zh": "JavaScript 中转站插件参考模板"
       },
       "files": [
         {
+          "path": "gale.json",
+          "dist_path": "files/example-provider/gale.json",
+          "sha256": "aa73c9081604c4bc4d889aca8f4c21303caa70e78ccdb19f6b25663822e6261f",
+          "sha512": "sha512-O5BnqsMLAh2UPUvg5LQEP4enNkIe7nnHFdbox3bnuSAQ4rVq2j01Q9z2BQgJfbPwc6/fOa5skReugbjMfFSY9g==",
+          "bytes": 203
+        },
+        {
           "path": "index.mjs",
           "dist_path": "files/example-provider/index.mjs",
           "sha256": "b9b8fe951e20921ec51cc4032fc82b03b736794b44fc4d95970b341c03b97f0d",
           "sha512": "sha512-fjCAKW/zUD43JhP9nQmsu4qYbMbKvNs/dZqRVO9o5Xlu2hA+Nx6uZA9lTa0+F8joHWn5z+XYHJSVbsVb83DNUw==",
           "bytes": 868
-        },
-        {
-          "path": "literouter.json",
-          "dist_path": "files/example-provider/literouter.json",
-          "sha256": "aa73c9081604c4bc4d889aca8f4c21303caa70e78ccdb19f6b25663822e6261f",
-          "sha512": "sha512-O5BnqsMLAh2UPUvg5LQEP4enNkIe7nnHFdbox3bnuSAQ4rVq2j01Q9z2BQgJfbPwc6/fOa5skReugbjMfFSY9g==",
-          "bytes": 203
         }
       ]
     },

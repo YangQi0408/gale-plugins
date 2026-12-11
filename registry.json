@@ -6,9 +6,9 @@
       "name": "Codex Subscription",
       "kind": "provider",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/codex-subscription",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/codex-subscription",
       "summary": {
         "en": "ChatGPT Codex subscription provider with built-in OAuth login",
         "zh": "内置 OAuth 登录的 ChatGPT Codex 订阅中转站插件"
@@ -19,9 +19,9 @@
       "name": "Context Compactor",
       "kind": "middleware",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/context-compactor",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/context-compactor",
       "summary": {
         "en": "Compacts long conversation histories before sending upstream",
         "zh": "在请求发往上游前自动压缩过长的对话历史"
@@ -32,9 +32,9 @@
       "name": "Example Provider",
       "kind": "provider",
       "version": "0.7.0",
-      "source": "literouter",
+      "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/example-provider",
+      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/example-provider",
       "summary": {
         "en": "Reference JS provider plugin template",
         "zh": "JavaScript 中转站插件参考模板"
