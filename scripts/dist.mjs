@@ -47,7 +47,7 @@ for (const entry of registry.plugins || []) {
     name: entry.name || entry.id,
     kind: entry.kind || 'middleware',
     version: entry.version || '0.1.0',
-    source: entry.source || 'literouter',
+    source: entry.source || 'gale',
     official: Boolean(entry.official),
     url: entry.url || '',
     summary: entry.summary || { en: '', zh: '' },

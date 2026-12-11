@@ -6,7 +6,7 @@ const outFile = path.resolve(process.argv[2] || path.join(process.cwd(), 'tagged
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 
 async function ghJson(url) {
-  const headers = { 'Accept': 'application/vnd.github+json', 'User-Agent': 'literouter-plugins-tagged/1.0' };
+  const headers = { 'Accept': 'application/vnd.github+json', 'User-Agent': 'gale-plugins-tagged/1.0' };
   if (token) headers['Authorization'] = `Bearer ${token}`;
   const res = await fetch(url, { headers });
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
@@ -15,7 +15,7 @@ async function ghJson(url) {
 
 const plugins = [];
 try {
-  const search = await ghJson('https://api.github.com/search/repositories?q=topic:literouter-plugin+archived:false&sort=stars&order=desc&per_page=100');
+  const search = await ghJson('https://api.github.com/search/repositories?q=topic:gale-plugin+archived:false&sort=stars&order=desc&per_page=100');
   for (const repo of search.items || []) {
     if (!repo.full_name || repo.fork) continue;
     plugins.push({
