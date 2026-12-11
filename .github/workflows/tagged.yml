@@ -1,0 +1,39 @@
+name: build-tagged
+on:
+  schedule: [{ cron: '*/30 * * * *' }]
+  workflow_dispatch:
+concurrency:
+  group: dist-branch
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  tagged:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Build tagged.json
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+        run: node scripts/tagged.mjs tagged.json
+      - name: Publish tagged.json to dist branch
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          cd "$work"
+          git init -b dist
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads "$remote" dist >/dev/null 2>&1; then
+            git fetch --depth=1 "$remote" dist
+            git checkout -B dist FETCH_HEAD
+          fi
+          cp "${{ github.workspace }}/tagged.json" ./tagged.json
+          git add tagged.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(dist): refresh tagged.json"
+            git push "$remote" dist:dist
+          fi

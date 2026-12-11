@@ -1,0 +1,40 @@
+name: build-dist
+on:
+  push:
+    branches: [main]
+    paths: ['registry.json', 'packages/**', 'scripts/dist.mjs']
+  workflow_dispatch:
+concurrency:
+  group: dist-branch
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node scripts/dist.mjs .dist-out
+      - name: Publish dist branch
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          cd "$work"
+          git init -b dist
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads "$remote" dist >/dev/null 2>&1; then
+            git fetch --depth=1 "$remote" dist
+            git checkout -B dist FETCH_HEAD
+          fi
+          rm -rf files index.json registry.json
+          cp -r "${{ github.workspace }}/.dist-out/." .
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(dist): rebuild plugin index"
+            git push "$remote" dist:dist
+          fi
