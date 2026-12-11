@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "codex-subscription",
+      "name": "Codex Subscription",
+      "kind": "provider",
+      "version": "0.7.0",
+      "source": "literouter",
+      "official": true,
+      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/codex-subscription",
+      "summary": {
+        "en": "ChatGPT Codex subscription provider with built-in OAuth login",
+        "zh": "内置 OAuth 登录的 ChatGPT Codex 订阅中转站插件"
+      }
+    },
+    {
+      "id": "context-compactor",
+      "name": "Context Compactor",
+      "kind": "middleware",
+      "version": "0.7.0",
+      "source": "literouter",
+      "official": true,
+      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/context-compactor",
+      "summary": {
+        "en": "Compacts long conversation histories before sending upstream",
+        "zh": "在请求发往上游前自动压缩过长的对话历史"
+      }
+    },
+    {
+      "id": "example-provider",
+      "name": "Example Provider",
+      "kind": "provider",
+      "version": "0.7.0",
+      "source": "literouter",
+      "official": true,
+      "url": "https://github.com/YangQi0408/literouter-plugins/tree/main/packages/example-provider",
+      "summary": {
+        "en": "Reference JS provider plugin template",
+        "zh": "JavaScript 中转站插件参考模板"
+      }
+    },
+    {
+      "id": "model-map",
+      "name": "Model Map",
+      "kind": "middleware",
+      "version": "0.1.1",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/model-map",
+      "summary": {
+        "en": "Rewrite request model names using configurable mapping rules",
+        "zh": "按规则自动重映射请求中的模型名称"
+      },
+      "remote_files": [
+        {
+          "path": "model-map.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/model-map/model-map.middleware.js",
+          "sha256": "2a2fc6a14d699dd252c0a5f75171fd9ec7ea447fc93f599e2f2572ed6d13ccf8"
+        }
+      ]
+    },
+    {
+      "id": "system-prompt",
+      "name": "System Prompt",
+      "kind": "middleware",
+      "version": "0.1.1",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/system-prompt",
+      "summary": {
+        "en": "Inject or prepend a default system prompt to requests",
+        "zh": "为请求自动注入或前置默认系统提示词"
+      },
+      "remote_files": [
+        {
+          "path": "system-prompt.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/system-prompt/system-prompt.middleware.js",
+          "sha256": "a8bf0e1add7221f8678356e3e81615a72009e9a98908f3af80953c234169e711"
+        }
+      ]
+    },
+    {
+      "id": "word-guard",
+      "name": "Word Guard",
+      "kind": "middleware",
+      "version": "0.1.1",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/word-guard",
+      "summary": {
+        "en": "Block or redact sensitive keywords in prompts and responses",
+        "zh": "拦截或脱敏请求与响应中的敏感词"
+      },
+      "remote_files": [
+        {
+          "path": "word-guard.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/word-guard/word-guard.middleware.js",
+          "sha256": "f6bbb2609576b266eaaa71ef5e561268bab99009e6d5cea866903b41bd96550e"
+        }
+      ]
+    },
+    {
+      "id": "think-tags",
+      "name": "Think Tags",
+      "kind": "middleware",
+      "version": "0.1.2",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/think-tags",
+      "summary": {
+        "en": "Normalize or strip <think> reasoning tags in model outputs",
+        "zh": "标准化或清理模型输出中的 <think> 思考标签"
+      },
+      "remote_files": [
+        {
+          "path": "think-tags.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/think-tags/think-tags.middleware.js",
+          "sha256": "982944e7359840cc3ea05f8d686b52a0c9eb26f7f0537963cb6ad6f1d6e1b742"
+        }
+      ]
+    },
+    {
+      "id": "param-override",
+      "name": "Param Override",
+      "kind": "middleware",
+      "version": "0.1.0",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/param-override",
+      "summary": {
+        "en": "Override sampling parameters such as temperature and top_p per model",
+        "zh": "按模型覆盖 temperature、top_p 等采样参数"
+      },
+      "remote_files": [
+        {
+          "path": "param-override.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/param-override/param-override.middleware.js",
+          "sha256": "a7ab9c7d97b2484b5d539662a9f302679948c50988c1ec3ad1a3ac2f0df7101a"
+        }
+      ]
+    }
+  ]
+}
