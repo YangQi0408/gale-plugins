@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T13:32:13.967Z",
+  "generated_at": "2026-12-12T11:27:31.845Z",
   "packages": {
     "codex-subscription": {
       "id": "codex-subscription",
@@ -9,7 +9,7 @@
       "version": "0.7.0",
       "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/codex-subscription",
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/codex-subscription",
       "summary": {
         "en": "ChatGPT Codex subscription provider with built-in OAuth login",
         "zh": "内置 OAuth 登录的 ChatGPT Codex 订阅中转站插件"
@@ -38,7 +38,7 @@
       "version": "0.7.0",
       "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/context-compactor",
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/context-compactor",
       "summary": {
         "en": "Compacts long conversation histories before sending upstream",
         "zh": "在请求发往上游前自动压缩过长的对话历史"
@@ -67,7 +67,7 @@
       "version": "0.7.0",
       "source": "gale",
       "official": true,
-      "url": "https://github.com/YangQi0408/gale-plugins/tree/main/packages/example-provider",
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/example-provider",
       "summary": {
         "en": "Reference JS provider plugin template",
         "zh": "JavaScript 中转站插件参考模板"
