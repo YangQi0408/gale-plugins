@@ -1,9 +1,9 @@
 # gale-plugins
 
-Official and curated community plugin registry for [Gale](https://github.com/YangQi0408/gale).
+Official and curated community plugin registry for [Gale](https://github.com/gale-labs/gale).
 
 - **`main` branch**: `registry.json`, `packages/<id>/` (`gale.json` + `index.mjs`), `scripts/dist.mjs`, `scripts/tagged.mjs`, GitHub Actions.
-- **`dist` branch**: `index.json`, `registry.json`, `tagged.json`, `files/<id>/*` (mirrored byte-for-byte via jsDelivr: `https://cdn.jsdelivr.net/gh/YangQi0408/gale-plugins@dist/index.json`).
+- **`dist` branch**: `index.json`, `registry.json`, `tagged.json`, `files/<id>/*` (mirrored byte-for-byte via jsDelivr: `https://cdn.jsdelivr.net/gh/gale-labs/gale-plugins@dist/index.json`).
 
 ---
 
